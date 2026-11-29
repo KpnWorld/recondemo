@@ -56,6 +56,7 @@ export function ConceptFooter() {
           Call Recon is not an emergency service. If anyone is hurt or in danger, call 911.
         </p>
         <p className="text-xs text-white/60">Everything under /demo uses made-up sample data that lives only in your browser tab. Nothing you click is saved, sent or charged.</p>
+        <p className="whitespace-normal break-words text-xs text-white">© {new Date().getFullYear()} Jeremiah J. McDowell. All rights reserved.</p>
       </div>
     </footer>
   );

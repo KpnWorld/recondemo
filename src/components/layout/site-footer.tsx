@@ -44,9 +44,10 @@ export async function SiteFooter() {
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-6 text-xs text-white/60 sm:flex-row sm:justify-between sm:px-6">
           <p>
-            © {year} {business.legalName || "Call Recon"}
+            {business.legalName || "Call Recon"}
             {business.address ? ` · ${business.address}` : null}
           </p>
+          <p className="whitespace-normal break-words text-white">© {year} Jeremiah J. McDowell. All rights reserved.</p>
           {!business.legalName || !business.address ? (
             <p>
               <Placeholder>Business legal name and address are set in Admin → Settings</Placeholder>
